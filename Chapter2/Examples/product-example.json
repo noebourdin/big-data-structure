@@ -1,0 +1,12 @@
+{
+    "IDP": 1,
+    "name": "iPhone 16 Pro",
+    "price": {
+        "value": 1199.99,
+        "currency": "USD",
+        "VAT": 0.2
+    },
+    "brand": "Apple",
+    "description": "The latest iPhone with advanced features.",
+    "image_url": "https://example.com/iphone16pro.jpg"
+}

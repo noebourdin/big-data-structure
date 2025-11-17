@@ -1,0 +1,50 @@
+{
+    "product": {
+        "IDP": 1,
+        "name": "iPhone 16 Pro",
+        "price": 2000,
+        "brand": "Apple",
+        "description": "The latest iPhone with advanced features.",
+        "image_url": "https://example.com/iphone13pro.jpg",
+        "categories": [
+            {
+                "title": "Electronics"
+            },
+            {
+                "title": "Smartphones"
+            }
+        ],
+        "supplier": {
+            "IDS": 15,
+            "name": "Apple Inc.",
+            "SIRET": 12345678900012,
+            "headOffice": "1 Infinite Loop, Cupertino, CA",
+            "Revenue": 365817000000
+        }
+    },
+    "stock": {
+        "quantity": 100,
+        "location": "Warehouse A"
+    },
+    "warehouse": {
+        "IDW": 1234,
+        "address": "1234 Warehouse St, Cityville, Country",
+        "capacity": 5000
+    },
+    "orderline": {
+        "date": "2023-10-05",
+        "quantity": 10,
+        "deliverDate": "2023-10-12",
+        "comment": "Please ensure all items are in stock before shipping.",
+        "grade": "A"
+    },
+    "client": {
+        "IDC": 5678,
+        "ln": "Doe",
+        "fn": "John",
+        "address": "1234 Elm St, Springfield, USA",
+        "nationality": "USA",
+        "birthDate": "1980-01-01",
+        "email": "johndoe@example.com"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "IDC": 5678,
+    "ln": "Doe",
+    "fn": "John",
+    "address": "1234 Elm St, Springfield, USA",
+    "nationality": "USA",
+    "birthDate": "1980-01-01",
+    "email": "johndoe@example.com"
+}
